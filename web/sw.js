@@ -1,5 +1,5 @@
 // Cache hors-ligne : l'appli marche sans réseau une fois installée.
-const VERSION = 'pomodoro-v1';
+const VERSION = 'pomodoro-v2';
 const FILES = ['./', 'index.html', 'styles.css', 'core.js', 'app.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 

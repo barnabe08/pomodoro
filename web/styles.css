@@ -87,9 +87,11 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
   padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); z-index: 5; }
 .tabs button { flex: 1; background: none; color: var(--muted); padding: 6px 0; font-size: 11px; font-weight: 600;
   display: flex; flex-direction: column; align-items: center; gap: 2px; border-radius: 12px; }
-.tabs button span { font-size: 21px; filter: grayscale(1); opacity: .7; }
+.tabs .ico { display: flex; align-items: center; justify-content: center; width: 54px; height: 30px; border-radius: 99px;
+  color: var(--primary); opacity: .72; transition: background .2s, opacity .2s; }
+.tabs .ico svg { width: 23px; height: 23px; }
 .tabs button.on { color: var(--primary); }
-.tabs button.on span { filter: none; opacity: 1; }
+.tabs button.on .ico { background: var(--primary-soft); opacity: 1; }
 
 /* Feuille d'édition */
 .sheet { position: fixed; inset: 0; z-index: 10; background: var(--bg); overflow-y: auto;
