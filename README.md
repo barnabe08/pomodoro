@@ -2,7 +2,7 @@
 
 ## 📱 iPhone : appli web
 
-Ouvre **https://barnabe08.github.io/pomodoro/** dans Safari → bouton Partager → **Sur l'écran d'accueil**.
+Hébergée sur **Vercel** (projet importé depuis ce dépôt, *Root Directory* = `web`). Ouvre l’adresse Vercel dans Safari → bouton Partager → **Sur l'écran d'accueil**.
 
 - Minuteur 25/5, emploi du temps avec une tâche par pomodoro. Les sessions démarrent toutes seules à l'heure prévue.
 - Blocage des applis grâce à l'appli **Raccourcis** d'iOS : une automatisation « quand j'ouvre Instagram » vérifie
