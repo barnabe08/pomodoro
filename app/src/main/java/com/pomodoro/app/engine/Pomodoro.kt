@@ -83,10 +83,12 @@ object Pomodoro {
 
         // Rattrapage : une session planifiée devrait être en cours mais rien ne tourne (alarme ratée, redémarrage…).
         if (run == null) {
-            Planner.ongoing(Store.sessions.value, now, zone, workMs(), breakMs())?.let { occ ->
-                run = ActiveRun(occ.startAt, occ.session.cycles, workMs(), breakMs(),
+            val occ = Planner.ongoing(Store.sessions.value, now, zone, workMs(), breakMs())
+            if (occ != null) {
+                val caught = ActiveRun(occ.startAt, occ.session.cycles, workMs(), breakMs(),
                     occ.session.title.ifBlank { "Session planifiée" }, occ.session.tasks, occ.session.id)
-                Store.setRun(run)
+                Store.setRun(caught)
+                run = caught
             }
         }
 
