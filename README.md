@@ -1,5 +1,17 @@
 # 🍅 Pomodoro
 
+## 📱 iPhone : appli web
+
+Ouvre **https://barnabe08.github.io/pomodoro/** dans Safari → bouton Partager → **Sur l'écran d'accueil**.
+
+- Minuteur 25/5, emploi du temps avec une tâche par pomodoro. Les sessions démarrent toutes seules à l'heure prévue.
+- Blocage des applis grâce à l'appli **Raccourcis** d'iOS : une automatisation « quand j'ouvre Instagram » vérifie
+  si on est dans un créneau de travail et affiche l'écran de blocage. Les étapes sont dans l'onglet **Blocage** de l'appli.
+- Rappels sonores, même appli fermée : export de l'emploi du temps vers le Calendrier (.ics).
+- Code : `web/` (HTML/CSS/JS sans dépendance), logique dans `web/core.js`, tests : `node web-tests/core.test.js`.
+
+## 🤖 Android : appli native
+
 Appli Android basée sur la technique Pomodoro : **25 min de travail, applis bloquées · 5 min de pause, tout est débloqué**.
 Un emploi du temps lance les sessions automatiquement et affiche ce que tu as prévu de faire à chaque pomodoro.
 

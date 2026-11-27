@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pomodoro</title>
+  <meta name="description" content="25 min de travail, 5 min de pause, emploi du temps et blocage des applis.">
+  <meta name="theme-color" content="#e5483b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Pomodoro">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="view"></main>
+  <nav id="tabs" class="tabs">
+    <button data-tab="timer"><span>⏱</span>Minuteur</button>
+    <button data-tab="plan"><span>📅</span>Planning</button>
+    <button data-tab="block"><span>🔒</span>Blocage</button>
+    <button data-tab="settings"><span>⚙️</span>Réglages</button>
+  </nav>
+  <div id="sheet" class="sheet" hidden></div>
+  <div id="toast" class="toast" hidden></div>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
