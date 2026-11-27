@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Pomodoro</string>
+    <string name="accessibility_description">Pomodoro utilise ce service uniquement pour savoir quelle appli est ouverte et afficher l\'écran de blocage pendant les 25 minutes de travail. Aucune donnée n\'est lue, enregistrée ni envoyée.</string>
+</resources>
